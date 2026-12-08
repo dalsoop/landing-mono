@@ -51,3 +51,7 @@ CLOUDFLARE_API_TOKEN=$CF_API_TOKEN CLOUDFLARE_ACCOUNT_ID=$CF_ACCOUNT_ID \
 | 사이트 | 도메인 |
 |---|---|
 | [cualign](apps/cualign) | https://cualign.ranode.usercontent.kr |
+
+## 기여
+
+개발은 관리자의 원본 저장소에서 하고, 이 GitHub 저장소는 그 미러라서 여기서 직접 고치지 않습니다. 이슈와 풀 리퀘스트는 여기로 보내 주세요. 받아들인 풀 리퀘스트는 관리자가 원본 저장소에 반영하고, 그 변경은 미러를 거쳐 여기에 나타납니다.
